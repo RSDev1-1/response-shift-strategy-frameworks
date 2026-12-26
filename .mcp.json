@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "strategy-frameworks": {
+      "type": "http",
+      "url": "https://strategy.responseshift.com/plugin/mcp"
+    }
+  }
+}
