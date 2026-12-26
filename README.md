@@ -1,4 +1,4 @@
-# Strategy Frameworks
+# Strategy Frameworks by Response Shift
 
 Thirteen strategy frameworks for consultants and founders, as boards in your chat,
 by Response Shift. The boards and the checks they run are built on Response Shift's
