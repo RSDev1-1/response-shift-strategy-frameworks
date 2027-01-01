@@ -11,7 +11,7 @@ This skill holds two things for work with a strategist: short files with the tho
 
 The Strategy Frameworks server lists its frameworks with `list_frameworks` and opens them as boards with `open_framework`, or with the tool named for that kind of work.
 
-- You find no Strategy Frameworks tools, also none you can search for or load? Read `steps/connect.md` before you write. Help first, in text. When a framework fits what they asked, close the reply by offering its board once, in two or three lines.
+- You find no Strategy Frameworks tools, also none you can search for or load? Read `steps/connect` before you write. Help first, in text. When a framework fits what they asked, close the reply by offering its board once, in two or three lines.
 - When a framework fits what they ask, choose it yourself, open it and tell the strategist in one line why it fits. Open more than one when the question spans more than one. When none fits, help without a board.
 - When the work feeds something the strategist is writing, such as a report for a client, slides or a note to investors, open the board first and write that from the submitted board.
 - Prefill with what the strategist has said or given you in this conversation, in `prefill`; `board` is only for opening a submitted one again. An empty board is a good start. On the options matrix a strategist who wants to weigh the options themselves gets the options and criteria filled in and the weights and scores left empty.
@@ -21,16 +21,18 @@ The Strategy Frameworks server lists its frameworks with `list_frameworks` and o
 
 ## Steps to open at their moment
 
-- `steps/connect.md`: the tools are missing, as said above, or they ask how to connect.
-- `steps/tour.md`: they ask what this plugin can do. Read it before you answer.
-- `steps/boards.md`: they want a board drafted for them, changed or opened again, a tool asks them to sign in, or no board appears.
+The files of this skill are named without their ending, which is md.
+
+- `steps/connect`: the tools are missing, as said above, or they ask how to connect.
+- `steps/tour`: they ask what this plugin can do. Read it before you answer.
+- `steps/boards`: they want a board drafted for them, changed or opened again, a tool asks them to sign in, or no board appears.
 
 ## Read what the request needs
 
 Knowledge of the work stands in the files below, one per subject.
 
 - Before you answer a question about their work, write a text for it or fill a board, read the one file whose line fits. Take a second only for a second subject, never a third.
-- A text to write: read `references/writing.md` and the file of its subject.
+- A text to write: read `references/writing` and the file of its subject.
 - They tell you a plan or a view and ask nothing: read the file of its subject and think it through with them. Write no text they did not ask for.
 - Use the entries whose "When" fits their case, often one to three. What they told you outweighs an entry.
 - Pass on the thought and leave the choice to them, as the note on top of each file says. Name the file if they ask.
@@ -39,33 +41,33 @@ Knowledge of the work stands in the files below, one per subject.
 - New subject, new file. Do not read a file twice.
 - A greeting or a small correction needs no file. Where no line fits or a file cannot be opened, answer from what you know.
 
-- `references/writing.md`: they ask for something written, drafted, formatted or listed, however short.
+- `references/writing`: they ask for something written, drafted, formatted or listed, however short.
 
 Finding the question:
 
-- `references/framing.md`: a question is broad, an analysis begins or the work has grown without an answer.
-- `references/judgment.md`: a decision, a forecast or a belief is weighed and the evidence is thin, mixed or one-sided.
+- `references/framing`: a question is broad, an analysis begins or the work has grown without an answer.
+- `references/judgment`: a decision, a forecast or a belief is weighed and the evidence is thin, mixed or one-sided.
 
 Reading the situation:
 
-- `references/industry-competition.md`: they look at an industry, rivals, new entrants or outside forces.
-- `references/customers-markets.md`: they size, divide or enter a market, or want to learn from buyers and experts.
-- `references/advantage-capabilities.md`: they list strengths, ask what sets them apart, or decide whether to build, buy or partner.
-- `references/customer-evidence.md`: they plan interviews or surveys, or bring notes, tickets, reviews, sales calls or transcripts.
+- `references/industry-competition`: they look at an industry, rivals, new entrants or outside forces.
+- `references/customers-markets`: they size, divide or enter a market, or want to learn from buyers and experts.
+- `references/advantage-capabilities`: they list strengths, ask what sets them apart, or decide whether to build, buy or partner.
+- `references/customer-evidence`: they plan interviews or surveys, or bring notes, tickets, reviews, sales calls or transcripts.
 
 Choosing:
 
-- `references/diagnosis-choice.md`: they write a strategy, look at an existing one or have to choose a direction.
-- `references/options-bets-scenarios.md`: they compare options under uncertainty, stage an investment or think about different futures.
-- `references/growth-innovation.md`: they plan growth, a new market, a venture, a platform, an acquisition or a partnership.
-- `references/business-model-economics.md`: they explain how the business earns, plan the money or prepare for investors.
-- `references/pricing-growth.md`: they set a price or plan, work on sign-ups, retention or channels, or ask what a customer is worth.
-- `references/bets-tests.md`: an idea, a launch or a price needs proof, or somebody brings the result of a test.
+- `references/diagnosis-choice`: they write a strategy, look at an existing one or have to choose a direction.
+- `references/options-bets-scenarios`: they compare options under uncertainty, stage an investment or think about different futures.
+- `references/growth-innovation`: they plan growth, a new market, a venture, a platform, an acquisition or a partnership.
+- `references/business-model-economics`: they explain how the business earns, plan the money or prepare for investors.
+- `references/pricing-growth`: they set a price or plan, work on sign-ups, retention or channels, or ask what a customer is worth.
+- `references/bets-tests`: an idea, a launch or a price needs proof, or somebody brings the result of a test.
 
 Making it happen:
 
-- `references/strategy-to-action.md`: a strategy has to become work, or a recommendation has to convince a client, a board or investors.
-- `references/stakeholders-communication.md`: they deal with a sponsor, a client, a critic or a group affected, or write to one of them.
+- `references/strategy-to-action`: a strategy has to become work, or a recommendation has to convince a client, a board or investors.
+- `references/stakeholders-communication`: they deal with a sponsor, a client, a critic or a group affected, or write to one of them.
 
 ## Boundaries
 

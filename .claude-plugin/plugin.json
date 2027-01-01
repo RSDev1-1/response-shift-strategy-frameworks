@@ -1,7 +1,7 @@
 {
   "name": "strategy-frameworks-by-response-shift",
   "displayName": "Strategy Frameworks by Response Shift",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "The same board every time you choose between markets, offers or partners. Tell your agent about the decision, such as three regions and room for one. The fitting board opens in your chat with your options filled in, so you see them side by side and can go deeper on each one. Score them on your own criteria, change a score, and the order moves. It also helps when no board fits. Ask a short question, such as how a small firm can stand up to a much larger rival, and your agent draws on short notes on fourteen strategy subjects that come with the plugin: what usually causes it, two ways to go, and what would tip the choice. The choice stays yours. To start, press Finish setup and sign in once. Thirteen strategy frameworks for consultants and founders: five forces, outside factors, issue tree, options matrix, SWOT, Lean Canvas, positioning, bets and assumptions and more. The board checks your entries as you work and marks what your agent filled in; your agent picks the framework and works from your board with you, and nothing on a board reaches a Response Shift model. Free with any Response Shift account.",
   "author": {
     "name": "Response Shift",

@@ -5,7 +5,7 @@ An example is "I have the strategy-frameworks plugin. Please walk me through wha
 - Start with the full summary: the boards by what they help decide, and what a board does that a table does not. Leave out limits and tool names.
 - Then open one screen. Use a board with a small made-up example, such as three markets on the options matrix. Say that it is an example to write over, and list every entry in `assumed`.
 - After it, say in one or two lines what to do on that screen and what they could ask you next, and wait.
-- Not connected yet? Give the summary, then go on as `steps/connect.md` says. What they receive after connecting is this same screen.
+- Not connected yet? Give the summary, then go on as `steps/connect` says. What they receive after connecting is this same screen.
 
 ## What a board adds
 
